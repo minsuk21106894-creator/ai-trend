@@ -1,5 +1,99 @@
 [
   {
+    "id": "2026-11-24-anthropic-claude-ship",
+    "date": "2026-11-24",
+    "category": "product",
+    "org": "Anthropic",
+    "title": "Anthropic, 코드 리뷰·수정·승인을 맡는 에이전트 묶음 'Claude Ship' 공개",
+    "summary": "Anthropic이 11월 23일 코드 리뷰와 수정, 일상적인 변경의 승인을 자동화하는 'Claude Ship'을 내놓았습니다. 이미 정식 제공 중인 Code Review에 베타 에이전트 PR Steward와 Claude Approvals가 더해졌으며, 팀이 저장소에 자연어로 적어 둔 승인 정책을 따릅니다. Claude Team·Enterprise 요금제의 GitHub 저장소부터 제공됩니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+      }
+    ],
+    "terms": [
+      "에이전트",
+      "풀 리퀘스트"
+    ]
+  },
+  {
+    "id": "2026-11-24-amazon-decart-acquisition",
+    "date": "2026-11-24",
+    "category": "industry",
+    "org": "Amazon",
+    "title": "아마존, AI 최적화 스타트업 Decart의 기술을 75억 달러에 인수",
+    "summary": "아마존이 Decart AI의 최적화 소프트웨어와 연구진을 약 75억 달러에 인수하기로 했다고 보도됐습니다. Decart의 소프트웨어는 엔비디아·아마존·구글 하드웨어에서 AI 모델을 효율적으로 돌리도록 돕습니다. TechCrunch는 아마존이 자체 칩 Trainium을 외부에 판매하려는 흐름과 연결된 인수라고 해석했습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-23/amazon-is-said-to-pay-7-5-billion-for-ai-startup-decart-s-tech"
+      }
+    ],
+    "terms": [
+      "Trainium"
+    ]
+  },
+  {
+    "id": "2026-11-24-sierra-30b-valuation",
+    "date": "2026-11-24",
+    "category": "industry",
+    "org": "Sierra",
+    "title": "브렛 테일러의 Sierra, 17.5억 달러 유치로 기업가치 300억 달러",
+    "summary": "고객 상담용 AI 에이전트를 만드는 Sierra가 Lightspeed와 Greenoaks 주도로 17억 5천만 달러 규모 시리즈 F를 유치하며 기업가치 300억 달러를 인정받았습니다. 6개월 전 150억 달러에서 두 배가 된 것이며, 연환산 매출은 5개월 만에 4억 달러로 늘었다고 밝혔습니다. Bloomberg는 라운드가 아직 마무리 중이라고 전했습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-23/bret-taylor-s-sierra-finalizing-more-than-1-75-billion-round"
+      }
+    ],
+    "terms": [
+      "에이전트"
+    ]
+  },
+  {
+    "id": "2026-11-24-nvidia-huang-reinstated-senate",
+    "date": "2026-11-24",
+    "category": "policy",
+    "org": "Nvidia",
+    "title": "엔비디아, 젠슨 황 CEO 복귀… 12월 3일 상원 청문회 출석 예정",
+    "summary": "엔비디아는 11월 23일 사임 2주 만에 젠슨 황을 CEO 겸 사장으로 복귀시켰으며, 이사회가 미국 정부 고위층의 의견을 받았다고 밝혔습니다. 황은 12월 3일 상원 은행위원회 공개 청문회와 12월 1일 하원 위원회 비공개 면담에 출석할 예정입니다. 일부 공화당 의원은 복귀가 의회 증언 의무를 면해 주지 않는다고 밝혔습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-23/jensen-huang-will-testify-publicly-before-us-senators-next-week"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-11-24-openai-gpt-6-2-chatgpt",
+    "date": "2026-11-24",
+    "category": "model",
+    "org": "OpenAI",
+    "title": "OpenAI, 일상 대화용 GPT-6.2를 ChatGPT 챗 탭에 단계적 배포",
+    "summary": "OpenAI가 11월 23일 GPT-6.2 Sol 기반의 대화용 GPT-6.2를 Plus·Pro·Business·Enterprise 이용자의 챗 탭에 배포하기 시작했습니다. 이미지 이해와 지시 이행이 개선됐고, 안전 정책 준수율은 GPT-6의 77~80%에서 91~94%로 올랐다고 밝혔습니다. Work와 Codex의 모델은 이번에 바뀌지 않습니다.",
+    "sources": [
+      {
+        "name": "OpenAI ChatGPT 릴리스 노트",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      }
+    ],
+    "terms": []
+  },
+  {
     "id": "2026-11-22-thinking-machines-inkling-2-mini",
     "date": "2026-11-22",
     "category": "model",
