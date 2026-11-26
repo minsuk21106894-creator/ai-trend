@@ -1,5 +1,98 @@
 [
   {
+    "id": "2026-11-26-openai-chat-work-merge",
+    "date": "2026-11-26",
+    "category": "product",
+    "org": "OpenAI",
+    "title": "OpenAI, ChatGPT의 채팅과 업무 기능을 합치고 사용 한도도 통합 시험",
+    "summary": "OpenAI가 일부 프로 구독자를 대상으로 채팅과 업무 기능을 하나로 합친 ChatGPT를 시험하고 있습니다. 두 기능이 사용 한도를 공유하게 되어 헤비 유저는 한도에 더 빨리 도달할 수 있으며, 12월에 더 넓게 적용될 예정입니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-11-26-claude-skills-over-mcp",
+    "date": "2026-11-26",
+    "category": "product",
+    "org": "Anthropic",
+    "title": "Claude와 Claude Code, MCP 서버로 에이전트 스킬을 전달하는 기능 공개 베타",
+    "summary": "Anthropic이 MCP 서버가 AI 에이전트용 스킬을 직접 전달할 수 있는 기능을 Claude와 Claude Code에서 공개 베타로 열었습니다. 프로·맥스·울트라 요금제에서는 기본으로 켜져 있어, 기업이 MCP 서버를 연결할 때 승인해야 할 범위가 달라집니다.",
+    "sources": [
+      {
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one"
+      }
+    ],
+    "terms": [
+      "MCP",
+      "에이전트"
+    ]
+  },
+  {
+    "id": "2026-11-26-new-york-ai-toy-ban",
+    "date": "2026-11-26",
+    "category": "policy",
+    "org": "뉴욕주",
+    "title": "뉴욕주, AI 챗봇 장난감 판매를 5년간 금지… 캘리포니아에 이어 두 번째",
+    "summary": "뉴욕주 캐시 호컬 주지사가 AI 챗봇이 탑재된 장난감의 판매를 5년간 금지하는 법안에 서명했습니다. 캘리포니아에 이어 두 번째로 이런 금지 조치를 도입한 주입니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-11-26-character-ai-chat-auction",
+    "date": "2026-11-26",
+    "category": "policy",
+    "org": "Character.AI",
+    "title": "주 법무장관 연합, Character.AI의 이용자 비공개 대화 경매 계획에 제동",
+    "summary": "42개 주 법무장관 연합이 파산 절차 중인 Character.AI가 이용자의 비공개 대화 데이터를 매각하려는 계획을 막으려 하고 있습니다. 경매는 12월 1일로 예정돼 있습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-11-26-fcc-spacex-orbital-data-centers",
+    "date": "2026-11-26",
+    "category": "industry",
+    "org": "SpaceX",
+    "title": "미 FCC, 스페이스X의 우주 AI 데이터센터 구축 계획을 조건부 승인",
+    "summary": "미국 연방통신위원회(FCC)가 스페이스X가 AI 데이터센터용 위성을 최대 100만 기까지 배치하는 계획을 조건부로 승인했습니다. 초기 규제 승인일 뿐이어서 궤도 데이터센터가 곧 가동된다는 뜻은 아닙니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-11-26-sp-nvidia-downgrade-review",
+    "date": "2026-11-26",
+    "category": "industry",
+    "org": "S&P Global",
+    "title": "S&P, 엔비디아 신용등급 AA에서 AA-로 강등 검토… 지배구조·핵심 인물 리스크 지적",
+    "summary": "S&P가 지배구조와 핵심 인물 의존 위험을 이유로 엔비디아의 신용등급을 AA에서 AA-로 낮추는 방안을 검토하고 있습니다. 검토는 90일 안에 마무리될 예정입니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
+      }
+    ],
+    "terms": []
+  },
+  {
     "id": "2026-11-25-crowdstrike-zscaler-acquisition",
     "date": "2026-11-25",
     "category": "industry",
