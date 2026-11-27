@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-11-27-nvidia-pause-southeast-asia-shipments",
+    "date": "2026-11-27",
+    "category": "industry",
+    "org": "Nvidia",
+    "title": "엔비디아, 동남아 4개국 대상 AI 서버 출하를 수출 규정 검토 동안 일시 중단",
+    "summary": "월스트리트저널 보도에 따르면 엔비디아가 델·슈퍼마이크로 등 제조 파트너에 말레이시아·싱가포르·태국·인도네시아행 서버 출하를 멈추라고 통보했습니다. 수출 규정 준수 여부를 검토하는 동안의 조치입니다. 미 상무부가 이들 국가에 첨단 칩 수출 허가 요건을 도입한 직후입니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal"
+      }
+    ],
+    "terms": [
+      "GPU"
+    ]
+  },
+  {
     "id": "2026-11-26-openai-chat-work-merge",
     "date": "2026-11-26",
     "category": "product",
