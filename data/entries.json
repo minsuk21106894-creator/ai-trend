@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-11-28-sap-weighs-10000-job-cuts-ai-restructuring",
+    "date": "2026-11-28",
+    "category": "industry",
+    "org": "SAP",
+    "title": "독일 SAP, AI 중심 구조조정으로 최소 1만 개 일자리 감축 검토",
+    "summary": "블룸버그는 11월 26일 SAP가 AI 중심의 구조조정의 일환으로 최소 1만 개 직무 감축을 검토하고 있다고 보도했습니다. SAP는 추가 조치에 대해 아직 결정된 것이 없다는 입장입니다.",
+    "sources": [
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-11-28-ai-shopping-agents-retailer-blocks",
+    "date": "2026-11-28",
+    "category": "product",
+    "title": "AI 쇼핑 에이전트 확산 속 아마존 등 사이트들이 접근 차단… 비자 조사서 실패율 43%",
+    "summary": "CNBC는 AI 쇼핑 에이전트가 주목받고 있지만 아마존이 자사 사이트를 전면 차단하는 등 접근을 막는 사이트가 늘고 있다고 전했습니다. 비자의 조사에서는 에이전트가 테스트의 약 43%에서 구매를 완료하지 못했습니다.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
+      }
+    ],
+    "terms": [
+      "에이전트"
+    ]
+  },
+  {
     "id": "2026-11-27-nvidia-pause-southeast-asia-shipments",
     "date": "2026-11-27",
     "category": "industry",
