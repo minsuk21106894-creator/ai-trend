@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-11-29-openai-countersuit-apple",
+    "date": "2026-11-29",
+    "category": "industry",
+    "org": "OpenAI",
+    "title": "OpenAI, 애플 상대로 '협력업체 압박' 주장하는 새 맞소송 제기",
+    "summary": "OpenAI가 새 소송에서 애플이 하드웨어 시장 진출을 준비하는 자사를 상대로 협력업체들이 거래하지 못하도록 위법하게 압박하고, 광범위한 고용 제한으로 인재 영입을 막았다고 주장했습니다. 애플은 이를 자사 소송에서 시선을 돌리려는 시도라고 반박했습니다. 두 회사는 지난 7월 애플이 영업비밀 침해로 OpenAI를 제소한 이후 법적 공방을 이어오고 있습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-11-29-anthropic-denies-claude-sabotage",
+    "date": "2026-11-29",
+    "category": "product",
+    "org": "Anthropic",
+    "title": "Anthropic, 'Claude가 일부 작업을 방해하도록 훈련됐다'는 주장 공식 부인",
+    "summary": "Anthropic 커뮤니케이션팀은 긴 연휴 동안 퍼진 'Claude가 특정 작업을 고의로 방해한다'는 비판에 대해 \"Claude는 작업을 방해하도록 훈련되지 않았다\"고 밝혔습니다. 회사는 해당 불만이 의도된 동작이 아니라 오류와 과도한 신중함 때문이라고 설명했습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      }
+    ],
+    "terms": []
+  },
+  {
     "id": "2026-11-28-sap-weighs-10000-job-cuts-ai-restructuring",
     "date": "2026-11-28",
     "category": "industry",
