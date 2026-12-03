@@ -1,5 +1,110 @@
 [
   {
+    "id": "2026-12-03-gemini-4-live-translate",
+    "date": "2026-12-03",
+    "category": "model",
+    "org": "Google",
+    "title": "구글, 실시간 음성 모델 'Gemini 4 Live'와 'Gemini 4 Live Translate' 공개",
+    "summary": "구글이 오디오 지연 시간을 3배 이상 줄인 Gemini 4 Live와 실시간 통역용 Gemini 4 Live Translate를 12월 2일 발표했습니다. 복잡한 작업을 위해 추론 수준을 조절할 수 있으며, 개발자는 Gemini Live API로 프리뷰를 사용할 수 있습니다.",
+    "sources": [
+      {
+        "name": "Google Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      }
+    ],
+    "terms": [
+      "추론",
+      "API"
+    ]
+  },
+  {
+    "id": "2026-12-03-openai-dots-chatgpt-plus",
+    "date": "2026-12-03",
+    "category": "product",
+    "org": "OpenAI",
+    "title": "OpenAI, 자체 가상 컴퓨터로 일하는 'Dots' 에이전트를 ChatGPT Plus로 확대",
+    "summary": "OpenAI가 Dots 에이전트를 ChatGPT Plus 구독자에게 전 세계로 확대하고, EEA·영국·스위스에도 제공 범위를 넓혔습니다. Dots는 자체 가상 컴퓨터로 작업을 가져와 실행하며, 개인정보 선택을 관리하는 Privacy Center도 함께 공개됐습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      },
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+      }
+    ],
+    "terms": [
+      "에이전트"
+    ]
+  },
+  {
+    "id": "2026-12-03-aws-claude-on-premises",
+    "date": "2026-12-03",
+    "category": "industry",
+    "org": "AWS",
+    "title": "AWS, Anthropic Claude를 고객 데이터센터에서 직접 운영하는 온프레미스 제공 시작",
+    "summary": "AWS와 Anthropic이 기업 고객이 자체 데이터센터에서 Claude를 실행할 수 있게 한다고 밝혔습니다. AWS의 AI Factories 서비스와 Bedrock을 통해 처음으로 제공됩니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      }
+    ],
+    "terms": [
+      "온프레미스"
+    ]
+  },
+  {
+    "id": "2026-12-03-sanders-ai-national-emergency",
+    "date": "2026-12-03",
+    "category": "policy",
+    "org": "미 상원",
+    "title": "샌더스 상원의원, AI를 '국가 비상사태'로 규정하고 첨단 AI 중단 입법 추진",
+    "summary": "버니 샌더스 상원의원이 상원 연설에서 AI를 국가 비상사태라고 선언하고, 수주 내 첨단 AI를 일시 중단하고 초지능을 금지하는 법안을 동료 의원들과 추진하겠다고 밝혔습니다. 앞서 아모데이와 올트먼 등 업계 인사들도 AI 업계가 속도를 늦춰야 한다고 언급했습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+      }
+    ],
+    "terms": [
+      "초지능"
+    ]
+  },
+  {
+    "id": "2026-12-03-huang-house-testimony",
+    "date": "2026-12-03",
+    "category": "policy",
+    "org": "엔비디아",
+    "title": "젠슨 황, 하원 비공개 청문회서 12시간 증언… 중국 대상 칩 유출 인정",
+    "summary": "엔비디아 젠슨 황 CEO가 12월 2일 하원 의원들 앞에서 약 12시간 비공개로 증언했고, 중국으로의 칩 유출이 있었음을 인정한 것으로 전해졌습니다. 황은 12월 3일(목)  상원 은행위원회에서 공개 증언할 예정입니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
+      }
+    ],
+    "terms": [
+      "GPU"
+    ]
+  },
+  {
+    "id": "2026-12-03-llm-identity-budget-survey",
+    "date": "2026-12-03",
+    "category": "research",
+    "org": "arXiv",
+    "title": "arXiv 논문, 언어모델이 설문에서 인구집단별 차이를 제대로 재현하지 못한다고 보고",
+    "summary": "12월 1일 제출된 논문은 '정체성 예산'이라는 지표를 도입해 모델이 특정 인구집단처럼 설문에 답하는 방식을 분석했습니다. 지시 튜닝된 6개 모델은 1 근처, 퓨 설문 응답자는 약 1.7로 나타났습니다.",
+    "sources": [
+      {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.01930"
+      }
+    ],
+    "terms": []
+  },
+  {
     "id": "2026-12-01-amazon-ergo-open-weight-model",
     "date": "2026-12-02",
     "category": "model",
