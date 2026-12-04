@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-04-cognition-78b-valuation",
+    "date": "2026-12-04",
+    "category": "industry",
+    "org": "Cognition",
+    "title": "AI 코딩 기업 코그니션, 30억 달러 이상 유치로 기업가치 780억 달러",
+    "summary": "AI 소프트웨어 엔지니어 'Devin'을 만드는 코그니션이 블로그를 통해 30억 달러 이상을 유치했다고 밝혔습니다. 기업가치는 780억 달러로, 석 달 전 480억 달러에서 크게 올랐습니다. 연환산 매출은 약 9억 달러에서 14억 달러 이상으로 늘었다고 합니다.",
+    "sources": [
+      {
+        "name": "PYMNTS",
+        "url": "https://www.pymnts.com/news/investment-tracker/2026/cognition-reaches-78-billion-valuation-in-third-funding-round-this-year/"
+      }
+    ],
+    "terms": [
+      "기업가치",
+      "에이전트"
+    ]
+  },
+  {
+    "id": "2026-12-04-baseten-3b-funding",
+    "date": "2026-12-04",
+    "category": "industry",
+    "org": "Baseten",
+    "title": "엔비디아 후원 AI 추론 기업 베이스텐, 30억 달러 조달",
+    "summary": "블룸버그에 따르면 AI 추론 서비스 기업 베이스텐이 두 차례에 걸쳐 약 30억 달러를 조달합니다. 기업가치는 260억~300억 달러 수준이며, 누적 조달액은 50억 달러를 넘게 됩니다.",
+    "sources": [
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai"
+      },
+      {
+        "name": "PYMNTS",
+        "url": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/"
+      }
+    ],
+    "terms": [
+      "추론",
+      "기업가치"
+    ]
+  },
+  {
+    "id": "2026-12-04-canada-global-ai-safety-board",
+    "date": "2026-12-04",
+    "category": "policy",
+    "org": "캐나다 정부",
+    "title": "캐나다 AI 장관, '금융안정위원회' 같은 글로벌 AI 안전 기구 조속 설립 촉구",
+    "summary": "에반 솔로몬 캐나다 AI 장관이 12월 3일 국제 AI 안전 기구를 서둘러 만들어야 한다고 밝혔습니다. 금융안정위원회를 본뜬 구조를 제시했으며, AI를 이용한 사이버 공격 증가를 이유로 들었습니다.",
+    "sources": [
+      {
+        "name": "Canadian Manufacturing",
+        "url": "https://canadianmanufacturing.com/manufacturing/solomon-says-need-for-global-ai-safety-board-is-urgent-323268"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-12-04-newsom-ai-safety-executive-order",
+    "date": "2026-12-04",
+    "category": "policy",
+    "org": "캘리포니아주",
+    "title": "뉴섬 주지사, AI 안전 법안 처리를 앞당기는 행정명령 발표 예고",
+    "summary": "개빈 뉴섬 캘리포니아 주지사가 다음 주 행정명령을 내려 AI 안전 관련 규칙 마련을 서두르겠다고 밝혔습니다. 지난달 주 정부가 낸 85쪽 분량 보고서를 후속 조치로 삼은 것으로, 아직 서명되지는 않았습니다.",
+    "sources": [
+      {
+        "name": "CalMatters",
+        "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"
+      }
+    ],
+    "terms": [
+      "행정명령"
+    ]
+  },
+  {
     "id": "2026-12-03-gemini-4-live-translate",
     "date": "2026-12-03",
     "category": "model",
