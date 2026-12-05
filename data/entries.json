@@ -1,5 +1,53 @@
 [
   {
+    "id": "2026-12-05-alibaba-qwen4-35b-a3b",
+    "date": "2026-12-05",
+    "category": "model",
+    "org": "Alibaba",
+    "title": "알리바바, 노트북에서 돌아가는 소형 오픈 웨이트 모델 'Qwen4-35B-A3B' 공개",
+    "summary": "알리바바가 4세대 Qwen 계열 첫 오픈 웨이트 모델 Qwen4-35B-A3B를 Apache 2.0 라이선스로 공개했습니다. 일반 노트북에서도 로컬로 실행할 수 있도록 작고 빠르게 설계됐다고 합니다.",
+    "sources": [
+      {
+        "name": "VentureBeat",
+        "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+      }
+    ],
+    "terms": [
+      "오픈 웨이트",
+      "Apache 2.0"
+    ]
+  },
+  {
+    "id": "2026-12-05-tsmc-arizona-100b",
+    "date": "2026-12-05",
+    "category": "industry",
+    "org": "TSMC",
+    "title": "TSMC, 애리조나 공장 단지에 1,000억 달러 추가 투자",
+    "summary": "TSMC가 금요일 이미 공장 5곳이 있는 애리조나 단지에 1,000억 달러를 추가로 투자하겠다고 밝혔습니다. AI 수요에 따른 칩 공급 부족이 배경으로 보도됐습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-12-05-apollo-openai-evaluators",
+    "date": "2026-12-05",
+    "category": "policy",
+    "org": "OpenAI",
+    "title": "아폴로 리서치 \"OpenAI가 독립 평가기관의 접근을 제한\"… OpenAI는 반박",
+    "summary": "아폴로 리서치 연구 책임자는 OpenAI가 평가 범위를 '한 모델의 학습 과정 중 일부'로만 해석했다고 주장했습니다. OpenAI 연구 책임자 마크 첸은 이를 사실과 다른 주장이라고 반박해, 약속된 접근 범위를 두고 양측이 엇갈립니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      }
+    ],
+    "terms": []
+  },
+  {
     "id": "2026-12-04-cognition-78b-valuation",
     "date": "2026-12-04",
     "category": "industry",
