@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-11-google-nano-banana-3",
+    "date": "2026-12-11",
+    "category": "product",
+    "org": "Google",
+    "title": "구글, 이미지를 레이어 단위로 편집하는 'Nano Banana 3' 공개",
+    "summary": "구글이 이미지 생성·편집 모델 Nano Banana 3를 공개했습니다. 평면 이미지를 배경·사물·글자 레이어로 나눠 일부만 고칠 수 있고 최대 8K 업스케일을 지원합니다. 생성물에는 SynthID 워터마크와 C2PA 콘텐츠 자격 증명이 붙습니다.",
+    "sources": [
+      {
+        "name": "9to5Google",
+        "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/"
+      }
+    ],
+    "terms": [
+      "워터마크"
+    ]
+  },
+  {
+    "id": "2026-12-11-canva-cora-agent",
+    "date": "2026-12-11",
+    "category": "product",
+    "org": "Canva",
+    "title": "캔바, 기존 AI 어시스턴트를 대체하는 단일 에이전트 'Cora' 출시",
+    "summary": "캔바가 프레젠테이션·웹사이트·포스터 등 프로젝트 전체를 맡는 AI 에이전트 Cora를 선보였습니다. 여러 에이전트로 나뉜 기존 방식을 하나로 합쳤으며, 캔바는 AI 운영 비용이 크게 줄었다고 밝혔습니다. 우선 무료·프로 요금제 사용자부터 적용됩니다.",
+    "sources": [
+      {
+        "name": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/08/canva-unveils-cora-rebuilding-its-agentic-ai-platform-from-the-ground-up/"
+      },
+      {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
+      }
+    ],
+    "terms": [
+      "에이전트"
+    ]
+  },
+  {
+    "id": "2026-12-11-nyt-sues-spacexsi-grok",
+    "date": "2026-12-11",
+    "category": "policy",
+    "org": "The New York Times",
+    "title": "뉴욕타임스, Grok의 기사 무단 학습 혐의로 머스크의 SpaceXSI 제소",
+    "summary": "뉴욕타임스가 샌프란시스코 연방법원에 SpaceXSI를 상대로 저작권 침해 소송을 냈습니다. Grok이 자사 기사를 학습에 쓰고 실시간 검색으로 복제했다며 수십억 달러 배상과 관련 모델·학습 데이터 폐기를 요구했습니다. 아직 주장 단계이며 판단은 나오지 않았습니다.",
+    "sources": [
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
+      },
+      {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training"
+      }
+    ],
+    "terms": []
+  },
+  {
     "id": "2026-12-10-hawley-data-center-moratorium",
     "date": "2026-12-10",
     "category": "policy",
