@@ -1,5 +1,83 @@
 [
   {
+    "id": "2026-12-13-openai-gpt-6-3-astra",
+    "date": "2026-12-13",
+    "category": "model",
+    "org": "OpenAI",
+    "title": "OpenAI, 지속 모드를 갖춘 GPT-6.3 Astra 출시",
+    "summary": "OpenAI가 12월 11일 GPT-6.3 Astra를 ChatGPT 유료 요금제와 API에 공개했습니다. 코딩 성능과 오디오·영상 이해가 강화됐고, Codex와 API에서 하루 넘게 한 작업을 이어가는 지속 모드가 추가됐습니다. 성능 비교는 OpenAI 자체 발표 기준입니다.",
+    "sources": [
+      {
+        "name": "OpenAI Developer Community",
+        "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+      },
+      {
+        "name": "TestingCatalog",
+        "url": "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/"
+      }
+    ],
+    "terms": [
+      "지속 모드"
+    ]
+  },
+  {
+    "id": "2026-12-13-deepmind-alphafold-kinome",
+    "date": "2026-12-13",
+    "category": "research",
+    "org": "Google DeepMind",
+    "title": "딥마인드, 세포 신호 전달을 예측하는 'AlphaFold Kinome' 공개",
+    "summary": "구글 딥마인드가 12월 10일 AlphaFold 3 기반으로 키네이스가 어떤 단백질 부위를 조절하는지 예측하는 AlphaFold Kinome을 발표했습니다. 6개 생물종에 대한 1억 5천만 건 이상의 예측이 AlphaFold 데이터베이스에 추가됩니다. 성능 수치는 딥마인드 자체 발표입니다.",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+      },
+      {
+        "name": "EMBL-EBI",
+        "url": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/"
+      }
+    ],
+    "terms": [
+      "키네이스"
+    ]
+  },
+  {
+    "id": "2026-12-13-nscale-anthropic-data-center-hold",
+    "date": "2026-12-13",
+    "category": "industry",
+    "org": "Nscale",
+    "title": "Nscale, 자금 조달 문제로 앤트로픽 연계 데이터센터 공사 중단",
+    "summary": "Nscale이 웨스트버지니아의 앤트로픽 연계 데이터센터 단지 공사를 자금 조달이 끝날 때까지 멈췄습니다. 이 소식에 코어위브와 네비우스 주가가 하락했고, Nscale은 2027년 1분기에 조달을 마무리할 것으로 예상합니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-12-13-house-rejects-ndaa-chip-export",
+    "date": "2026-12-13",
+    "category": "policy",
+    "org": "미국 하원",
+    "title": "미 하원, 칩 수출 통제 조항 담긴 국방수권법안 부결",
+    "summary": "미국 하원이 197대 224로 국방수권법안을 부결시켰습니다. 이 법안에는 MATCH Act, AI Overwatch Act, Chip Security Act 등 중국 대상 AI 칩 수출 통제 3건이 포함돼 있어 입법이 지연될 전망입니다.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress"
+      }
+    ],
+    "terms": [
+      "수출 통제"
+    ]
+  },
+  {
     "id": "2026-12-11-google-nano-banana-3",
     "date": "2026-12-11",
     "category": "product",
