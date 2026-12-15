@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-15-korea-ai-for-all-public-ai-service",
+    "date": "2026-12-15",
+    "category": "policy",
+    "org": "과학기술정보통신부",
+    "title": "한국 정부, 국민 대상 무료 공공 AI 서비스 'AI for All'을 15일 공개",
+    "summary": "과학기술정보통신부가 SK텔레콤·KT·카카오 컨소시엄이 만든 무료 AI 서비스를 12월 15일 전국에 공개한다고 밝혔습니다. 카카오톡 등 메신저에서 공공서비스 안내와 신청을 도와주는 AI 에이전트 형태로 제공될 예정입니다. 앞서 진행된 베타 테스트에서 일부 기능 오작동 논란이 있었던 만큼 실제 운영 안정성이 관건입니다.",
+    "sources": [
+      {
+        "name": "The Star",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/south-korea-to-introduce-public-ai-service-on-december-15-minister-says-"
+      },
+      {
+        "name": "Digital Today",
+        "url": "https://www.digitaltoday.co.kr/en/view/133246/government-to-unveil-ai-for-everyone-on-dec-15-lee-says-data-dividend-under-review"
+      }
+    ],
+    "terms": [
+      "AI 에이전트"
+    ]
+  },
+  {
+    "id": "2026-12-15-openai-shanghai-supply-chain-subsidiary",
+    "date": "2026-12-15",
+    "category": "industry",
+    "org": "OpenAI",
+    "title": "OpenAI, 상하이 자유무역지구에 중국 본토 첫 자회사 설립",
+    "summary": "OpenAI가 상하이 자유무역지구에 100% 자회사 'Aolian(상하이) 공급망관리'를 등록한 사실이 중국 기업 등기 정보로 확인됐습니다. 등록자본금은 50만 위안이며 공급망 업무 지원이 목적이라고 OpenAI 대변인이 밝혔습니다. ChatGPT의 중국 본토 출시를 뜻하는 것은 아닙니다.",
+    "sources": [
+      {
+        "name": "TechNode",
+        "url": "https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/"
+      },
+      {
+        "name": "SCMP",
+        "url": "https://scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains"
+      }
+    ],
+    "terms": []
+  },
+  {
     "id": "2026-12-13-openai-gpt-6-3-astra",
     "date": "2026-12-13",
     "category": "model",
