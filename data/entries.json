@@ -1,5 +1,61 @@
 [
   {
+    "id": "2026-12-16-perplexity-35b-valuation",
+    "date": "2026-12-16",
+    "category": "industry",
+    "org": "Perplexity",
+    "title": "퍼플렉시티, 엔비디아 참여 속에 기업가치 350억 달러 평가받은 투자 유치",
+    "summary": "퍼플렉시티 CEO는 새 투자 라운드에서 기업가치 350억 달러를 인정받았다고 밝혔습니다. 엔비디아가 이번 라운드에 참여했으며, 조달 규모는 공개되지 않았습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says"
+      }
+    ],
+    "terms": [
+      "기업가치"
+    ]
+  },
+  {
+    "id": "2026-12-16-goodfire-series-c",
+    "date": "2026-12-16",
+    "category": "research",
+    "org": "Goodfire",
+    "title": "OpenAI 안전 점검 협력사 Goodfire, 2억 달러 유치로 기업가치 21억 달러",
+    "summary": "AI 내부를 들여다보는 해석가능성 연구 스타트업 Goodfire가 NEA 주도로 시리즈 C에서 2억 달러를 조달했습니다. 기업가치는 21억 달러이며, OpenAI의 안전성 점검 협력사 중 하나로 알려졌습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+      }
+    ],
+    "terms": [
+      "기업가치",
+      "해석가능성"
+    ]
+  },
+  {
+    "id": "2026-12-16-ai-datacenter-energy-tax",
+    "date": "2026-12-16",
+    "category": "policy",
+    "org": "미 연방의회",
+    "title": "미 민주당 의원들, 대형 AI 데이터센터 전력 사용에 세금 부과 법안 발의",
+    "summary": "워런·블런트 로체스터 상원의원과 슈나이더 하원의원이 대형 AI 데이터센터의 전력 사용량에 킬로와트시당 10~20센트를 부과하는 법안을 발의했습니다. 법안 통과 여부는 아직 불투명합니다.",
+    "sources": [
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-15/ai-data-center-tax-pushed-by-progressive-moderate-democrats"
+      }
+    ],
+    "terms": [
+      "데이터센터"
+    ]
+  },
+  {
     "id": "2026-12-15-korea-ai-for-all-public-ai-service",
     "date": "2026-12-15",
     "category": "policy",
