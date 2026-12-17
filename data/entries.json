@@ -1,5 +1,64 @@
 [
   {
+    "id": "2026-12-17-google-gemini-titanium",
+    "date": "2026-12-17",
+    "category": "model",
+    "org": "Google",
+    "title": "구글, 승인된 파트너에게만 제공하는 사이버 방어 전용 모델 'Gemini Titanium' 공개",
+    "summary": "구글이 취약점 탐지·패치·레드팀 등 7가지 보안 작업에 특화된 Gemini Titanium을 16일 공개했습니다. 새로 만든 'Fairwind Beacon' 등급을 통해 심사를 통과한 파트너에게만 제공되며, 일반 Gemini로 출시할 계획은 없다고 합니다. 구글은 크로미움에서 알려지지 않은 취약점 140건을 찾았다고 밝혔으나, 성능 수치는 구글이 직접 발표한 것입니다.",
+    "sources": [
+      {
+        "name": "CyberScoop",
+        "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/"
+      },
+      {
+        "name": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/"
+      }
+    ],
+    "terms": [
+      "레드팀",
+      "벤치마크",
+      "제로데이"
+    ]
+  },
+  {
+    "id": "2026-12-17-google-gemini-live-duplex-1",
+    "date": "2026-12-17",
+    "category": "product",
+    "org": "Google",
+    "title": "구글, 첫 풀 듀플렉스 음성 모델 'Gemini Live Duplex 1'과 기업용 'Gemini Live 1' 공개",
+    "summary": "구글이 말하는 동안에도 계속 듣고 볼 수 있는 첫 풀 듀플렉스 모델 Gemini Live Duplex 1을 공개했습니다. 영어에 최적화되어 있으며, 70개 이상 언어를 지원하는 기업용 Gemini Live 1도 함께 나왔습니다. 두 모델 모두 Google AI Studio와 Live Interactions API에서 쓸 수 있습니다.",
+    "sources": [
+      {
+        "name": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/"
+      }
+    ],
+    "terms": [
+      "풀 듀플렉스",
+      "API"
+    ]
+  },
+  {
+    "id": "2026-12-17-physical-intelligence-raises-1-5b",
+    "date": "2026-12-17",
+    "category": "industry",
+    "org": "Physical Intelligence",
+    "title": "로봇용 AI 두뇌 개발 Physical Intelligence, 15억 달러 유치로 기업가치 206억 달러",
+    "summary": "로봇용 범용 AI를 만드는 Physical Intelligence가 Avenir와 Lux Capital 주도로 15억 달러를 유치했고, 기업가치는 206억 달러로 평가됐습니다. 누적 조달액은 약 35억 달러이며, 80억 파라미터 규모의 새 모델 π1도 함께 공개했습니다.",
+    "sources": [
+      {
+        "name": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/"
+      }
+    ],
+    "terms": [
+      "기업가치",
+      "파라미터"
+    ]
+  },
+  {
     "id": "2026-12-16-perplexity-35b-valuation",
     "date": "2026-12-16",
     "category": "industry",
