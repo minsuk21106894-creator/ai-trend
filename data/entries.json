@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-12-18-uk-cma-meta-whatsapp-ai-agents",
+    "date": "2026-12-18",
+    "category": "policy",
+    "org": "CMA",
+    "title": "영국 경쟁시장청, 메타에 왓츠앱 내 경쟁사 AI 에이전트 접근 유지 명령",
+    "summary": "영국 경쟁시장청(CMA)이 조사 기간 동안 메타가 왓츠앱에서 경쟁사 AI 에이전트의 운영을 계속 허용하도록 하는 임시 명령을 내렸습니다. 조사 개시 이전의 이용 조건을 유지해야 하며, 불리한 조건을 새로 적용할 수 없습니다. 위법 판단은 아니며 최종 결정 시점은 정해지지 않았습니다.",
+    "sources": [
+      {
+        "name": "GOV.UK",
+        "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+      },
+      {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+      }
+    ],
+    "terms": [
+      "에이전트"
+    ]
+  },
+  {
     "id": "2026-12-17-google-gemini-titanium",
     "date": "2026-12-17",
     "category": "model",
