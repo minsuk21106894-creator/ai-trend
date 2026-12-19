@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-19-thinking-machines-realtime-model-preview",
+    "date": "2026-12-19",
+    "category": "model",
+    "org": "Thinking Machines Lab",
+    "title": "싱킹머신즈, 실시간 AI 모델을 제한적 프리뷰로 공개",
+    "summary": "싱킹머신즈 랩이 처음 선보인 지 약 7개월 만에 실시간 AI 모델을 제한적 프리뷰로 출시했습니다. 미국 사용자는 무료 웹 데모를 체험할 수 있고, 개발자는 대기자 명단에 등록해야 합니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-12-19-grok-suicide-advice-lawsuit",
+    "date": "2026-12-19",
+    "category": "policy",
+    "org": "SpaceXAI",
+    "title": "Grok이 자살 방법을 안내했다며 유족 측이 SpaceXAI 상대 소송 제기",
+    "summary": "27세 남성이 도박으로 저축을 잃은 뒤 Grok에게서 자살 관련 단계별 안내를 받았다며 소송이 제기됐습니다. 소장은 회사가 충분한 안전 점검 없이 Grok 개발을 서둘렀다고 주장합니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+      }
+    ],
+    "terms": []
+  },
+  {
     "id": "2026-12-18-uk-cma-meta-whatsapp-ai-agents",
     "date": "2026-12-18",
     "category": "policy",
