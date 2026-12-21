@@ -1,5 +1,59 @@
 [
   {
+    "id": "2026-12-21-openai-gpt-live-1-2",
+    "date": "2026-12-21",
+    "category": "model",
+    "org": "OpenAI",
+    "title": "OpenAI, 영상까지 동시에 보며 대화하는 'GPT-Live-1.2' 공개",
+    "summary": "OpenAI가 18일 풀 듀플렉스 영상 기능을 갖춘 GPT-Live-1.2를 ChatGPT와 API에 공개했습니다. 유료 이용자는 카메라나 화면을 공유하면서 모델과 대화할 수 있고, 개발자는 gpt-live-1.2 모델로 오디오·텍스트·영상을 입력할 수 있습니다. 무료·Go 이용자에게는 별도 모델 'Quip'이 기본으로 제공됩니다.",
+    "sources": [
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      }
+    ],
+    "terms": [
+      "풀 듀플렉스",
+      "API"
+    ]
+  },
+  {
+    "id": "2026-12-21-mistral-5-nano-flash",
+    "date": "2026-12-21",
+    "category": "model",
+    "org": "Mistral AI",
+    "title": "Mistral, 엔비디아와 함께 사전학습한 'Mistral 5 Nano·Flash' 공개 프리뷰",
+    "summary": "Mistral AI가 17일 Mistral 5 Nano와 Flash를 API와 오픈 웨이트로 공개 프리뷰했습니다. 두 모델은 엔비디아와의 Nemotron Coalition에서 공동 사전학습되었고, Nano는 950억 파라미터, Flash는 4,220억 파라미터의 전문가 혼합(MoE) 구조입니다. Flash는 에이전트·코딩 작업을 겨냥했습니다.",
+    "sources": [
+      {
+        "name": "Mistral 릴리스 노트",
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+      }
+    ],
+    "terms": [
+      "오픈 웨이트",
+      "파라미터",
+      "전문가 혼합"
+    ]
+  },
+  {
+    "id": "2026-12-21-faraday-future-sells-auto-business",
+    "date": "2026-12-21",
+    "category": "industry",
+    "org": "Faraday Future",
+    "title": "패러데이 퓨처, 자동차 사업 매각하고 로봇·피지컬 AI로 전환",
+    "summary": "전기차 스타트업 패러데이 퓨처가 규제 당국 제출 서류를 통해 자동차 사업 매각 방침을 밝혔습니다. 로봇과 피지컬 AI에 집중하겠다는 계획이며, 아직 인수자는 발표되지 않았습니다.",
+    "sources": [
+      {
+        "name": "TechCrunch Mobility",
+        "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
+      }
+    ],
+    "terms": [
+      "피지컬 AI"
+    ]
+  },
+  {
     "id": "2026-12-19-thinking-machines-realtime-model-preview",
     "date": "2026-12-19",
     "category": "model",
