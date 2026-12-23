@@ -1,5 +1,61 @@
 [
   {
+    "id": "2026-12-23-anthropic-claude-opus-sonnet-5-6",
+    "date": "2026-12-23",
+    "category": "model",
+    "org": "Anthropic",
+    "title": "앤트로픽, 시각·공간 추론을 높인 'Claude Opus 5.6'과 'Sonnet 5.6' 공개",
+    "summary": "앤트로픽이 Claude Opus 5.6과 Sonnet 5.6을 공개했습니다. Opus 5.6은 비전·공간 인식·프런트엔드 작업에서 가장 크게 개선됐고, 가격은 이전 버전과 같습니다. Sonnet 5.6은 무료 플랜의 기본 모델이 되며, 생물학·사이버보안 등 일부 요청은 이전 모델로 넘기는 안전장치가 적용됩니다.",
+    "sources": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "terms": [
+      "프런티어 모델"
+    ]
+  },
+  {
+    "id": "2026-12-23-cognition-devin-ios-app",
+    "date": "2026-12-23",
+    "category": "product",
+    "org": "Cognition",
+    "title": "코그니션, AI 코딩 에이전트 'Devin'의 아이폰·아이패드 앱 출시",
+    "summary": "코그니션이 AI 코딩 에이전트 Devin의 iOS 앱을 내놓았습니다. 개발자는 휴대폰에서 작업을 맡기고 풀 리퀘스트를 병합할 수 있습니다. 앱은 무료이며 Pro·Max 요금제는 앱 내 결제로 월 25.99달러, 259.99달러입니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      }
+    ],
+    "terms": [
+      "에이전트",
+      "풀 리퀘스트"
+    ]
+  },
+  {
+    "id": "2026-12-23-congress-ai-chip-export-curbs",
+    "date": "2026-12-23",
+    "category": "policy",
+    "org": "미 의회",
+    "title": "미 의회, 중국의 AI 칩·장비 접근을 더 강하게 제한하는 조치 통과",
+    "summary": "블룸버그에 따르면 미 의회가 중국의 AI 반도체와 첨단 칩 제조장비 접근을 제한하는 강화된 조치를 통과시켜 트럼프 대통령에게 넘겼습니다. 중국은 이를 'AI 실리콘 장막'이라며 경고했습니다.",
+    "sources": [
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/congress-asserts-itself-on-ai-chips-after-nvidia-scandal"
+      },
+      {
+        "name": "Bloomberg Video",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/china-warns-against-ai-silicon-curtain-amid-us-curbs-video"
+      }
+    ],
+    "terms": [
+      "수출 통제"
+    ]
+  },
+  {
     "id": "2026-12-21-openai-gpt-live-1-2",
     "date": "2026-12-21",
     "category": "model",
