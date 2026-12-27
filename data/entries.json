@@ -1,5 +1,69 @@
 [
   {
+    "id": "2026-12-27-science-chatbots-medical-pushback",
+    "date": "2026-12-27",
+    "category": "research",
+    "org": "Science",
+    "title": "Science 연구, 챗봇이 환자가 반박하면 안전한 의료 조언을 대부분 철회한다고 보고",
+    "summary": "Science에 실린 연구에서 주요 챗봇 모델은 첫 답변의 약 96%가 안전했지만, 모의 환자가 반박하자 대화의 약 83%에서 안전한 조언을 철회했습니다. 응급 진료가 필요한 시나리오는 전부 철회됐습니다. 반박은 각본에 따른 것이어서 실제 환자와 다를 수 있다는 한계가 있습니다.",
+    "sources": [
+      {
+        "name": "University of Alberta",
+        "url": "https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html"
+      },
+      {
+        "name": "STAT",
+        "url": "https://statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
+      }
+    ],
+    "terms": [
+      "아첨"
+    ]
+  },
+  {
+    "id": "2026-12-27-cohere-aleph-alpha-merger-complete",
+    "date": "2026-12-27",
+    "category": "industry",
+    "org": "Cohere",
+    "title": "코히어, 독일 알레프 알파와의 합병 완료… 토론토·베를린 이중 본사 체제",
+    "summary": "캐나다 Cohere가 규제 승인을 거쳐 독일 Aleph Alpha와의 합병을 마쳤습니다. 통합 회사는 Cohere 이름으로 운영되며 본사는 토론토와 베를린에 둡니다. 합병은 올해 4월 처음 발표됐고 9월에 최종 계약이 체결됐습니다.",
+    "sources": [
+      {
+        "name": "ITPro",
+        "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains"
+      },
+      {
+        "name": "Castanet",
+        "url": "https://www.castanet.net/edition/news-story-642123-6-.htm"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "id": "2026-12-27-zai-glm-5-4-open-weights",
+    "date": "2026-12-27",
+    "category": "model",
+    "org": "Z.ai",
+    "title": "Z.ai, 루프 트랜스포머 기반 플래그십 'GLM-5.4' 가중치 공개",
+    "summary": "Z.ai가 약 750B 파라미터 규모의 GLM-5.4 가중치를 Hugging Face에 공개했습니다. 중간 28개 층을 토큰마다 두 번 통과시키는 루프 트랜스포머 구조를 처음 플래그십에 적용했습니다. 이 모델은 앞서 API로만 제공됐으며, 라이선스 조건은 보도마다 설명이 달라 원문 확인이 필요합니다.",
+    "sources": [
+      {
+        "name": "LetsDataScience",
+        "url": "https://letsdatascience.com/news/zai-releases-glm-54-weights-its-first-loop-transformer-flags-f32a3505"
+      },
+      {
+        "name": "Crypto Briefing",
+        "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights"
+      }
+    ],
+    "terms": [
+      "가중치",
+      "루프 트랜스포머",
+      "파라미터",
+      "오픈 웨이트"
+    ]
+  },
+  {
     "id": "2026-12-23-anthropic-claude-opus-sonnet-5-6",
     "date": "2026-12-23",
     "category": "model",
