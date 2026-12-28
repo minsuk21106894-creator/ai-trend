@@ -1,5 +1,54 @@
 [
   {
+    "id": "2026-12-28-google-gemini-crypto-guardrails",
+    "date": "2026-12-28",
+    "category": "policy",
+    "org": "Google",
+    "title": "구글, 최신 Gemini 모델이 널리 쓰이는 암호를 무력화하는 데 쓰이지 않도록 안전장치 추가",
+    "summary": "구글이 Carbon과 Neon 등 최신 Gemini 모델을 업데이트해, 널리 쓰이는 암호 체계를 깨뜨리려는 요청을 막겠다고 밝혔습니다. 영향받는 요청은 소수에 그칠 것이라면서도 불필요한 거부가 일부 생길 수 있다고 인정했습니다. 앞서 Anthropic과 OpenAI가 AI가 찾아낸 암호 약점을 공개한 데 이은 조치입니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      }
+    ],
+    "terms": [
+      "양자내성암호"
+    ]
+  },
+  {
+    "id": "2026-12-28-trump-warns-chip-export-bill",
+    "date": "2026-12-28",
+    "category": "policy",
+    "org": "미국 정부",
+    "title": "트럼프, 의회가 통과시킨 AI 칩 수출 통제 법안에 공화당 의원들에게 강한 경고",
+    "summary": "액시오스 보도에 따르면 트럼프 대통령 측이 공화당 의원들에게 이번 칩 수출 통제안이 대만 공격을 '불가피'하게 만들 수 있다고 경고했습니다. 이 법안은 상·하원을 만장일치로 통과했으며, 연말까지 거부권을 행사하지 않으면 법이 됩니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      }
+    ],
+    "terms": [
+      "수출 통제"
+    ]
+  },
+  {
+    "id": "2026-12-28-china-payment-firms-ai-cyberattacks",
+    "date": "2026-12-28",
+    "category": "industry",
+    "title": "크리스마스 주간 중국 결제업체 50여 곳, AI 활용 사이버 공격 받은 것으로 보도",
+    "summary": "TechCrunch는 중국의 제3자 결제업체 50곳 이상이 크리스마스 주간에 AI를 활용한 것으로 보이는 사이버 공격을 받았다고 전했습니다. 아시아·태평양 지역이 2026년 말 높은 사이버 경계 상태에 있다는 분석 기사의 일부입니다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      }
+    ],
+    "terms": [],
+    "org": "중국 결제업계"
+  },
+  {
     "id": "2026-12-27-science-chatbots-medical-pushback",
     "date": "2026-12-27",
     "category": "research",
