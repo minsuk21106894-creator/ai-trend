@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-12-30-singapore-charges-megaspeed-nvidia-chips",
+    "date": "2026-12-30",
+    "category": "policy",
+    "org": "Megaspeed",
+    "title": "싱가포르, 엔비디아 AI 칩 중국 유출 의혹 클라우드 업체 메가스피드 기소",
+    "summary": "싱가포르 당국이 12월 28일 클라우드 업체 메가스피드를 범죄수익 처리 혐의 2건으로 기소할 예정이라고 법원 기록과 보도를 통해 알려졌습니다. 미국은 이 업체가 엔비디아 AI 칩을 수출 통제를 어기고 중국으로 빼돌리는 데 관여했다고 보고 있으며, 업체는 혐의를 부인하고 있습니다.",
+    "sources": [
+      {
+        "name": "Khaleej Times",
+        "url": "https://www.khaleejtimes.com/world/singapore-megaspeed-charged-nvidia-chips-diversion-allegations"
+      },
+      {
+        "name": "SCMP",
+        "url": "https://scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair"
+      }
+    ],
+    "terms": [
+      "수출 통제",
+      "GPU"
+    ]
+  },
+  {
     "id": "2026-12-28-google-gemini-crypto-guardrails",
     "date": "2026-12-28",
     "category": "policy",
