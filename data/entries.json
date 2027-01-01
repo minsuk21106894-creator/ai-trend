@@ -1,5 +1,26 @@
 [
   {
+    "id": "2027-01-01-us-state-ai-laws-take-effect",
+    "date": "2027-01-01",
+    "category": "policy",
+    "org": "미국 주정부",
+    "title": "콜로라도·뉴욕 RAISE법 등 미국 주(州) AI 규제 다수, 2027년 1월 1일 시행",
+    "summary": "콜로라도의 자동 의사결정 규제법과 뉴욕의 프런티어 AI 안전법(RAISE Act) 등 여러 주의 AI 법이 1월 1일부터 시행됩니다. RAISE Act는 연 매출 5억 달러 초과 개발사가 대상이며, 캘리포니아·코네티컷·워싱턴의 AI 관련 조항도 같은 날 발효됩니다.",
+    "sources": [
+      {
+        "name": "Morrison Foerster",
+        "url": "https://www.mofo.com/resources/insights/261202-us-ai-laws-2027-regulatory-calendar"
+      },
+      {
+        "name": "IAPP",
+        "url": "https://iapp.org/news/a/hochul-enacts-new-yorks-ai-safety-and-transparency-bill"
+      }
+    ],
+    "terms": [
+      "프런티어 모델"
+    ]
+  },
+  {
     "id": "2026-12-30-singapore-charges-megaspeed-nvidia-chips",
     "date": "2026-12-30",
     "category": "policy",
